@@ -1,0 +1,64 @@
+{
+  "captured": "2026-11-28",
+  "source": "https://meepl.info (GoDaddy Website Builder 8.0)",
+  "company": {
+    "name": "Mohan Enviro Engineering Private Limited",
+    "brand": "MEEPL",
+    "founded": 2020,
+    "address": "135, Anand Industrial Area Road, Anand Industrial Estate, Mohan Nagar, Ghaziabad, Uttar Pradesh, India",
+    "phone": "9971039402",
+    "whatsapp": "https://wa.me/919971039402",
+    "email": "projects@meepl.info",
+    "tagline": "Water and waste water treatment plants",
+    "who_we_are": "Technological innovations in the water industry since 2020. Ideas, design, manufacture, installation and commissioning of engineered products for water and wastewater treatment.",
+    "approvals": ["UPJAL NIGAM", "SWSM-UP", "PHED Rajasthan", "RUIDP", "AUSSB", "PWSSB"]
+  },
+  "seo": {
+    "home_title": "WTP, Clariflocculator, Flash Mixer, Sluice Gates, MCC panel, PLC/SCADA Gas Chlorination Systems for Efficient Water Treatment",
+    "home_description": "Explore our range of gas chlorination systems for effective water treatment in various applications such as WTP, STP, and ETP.",
+    "projects_title": "Water Treatment Projects | Completed & Ongoing by MEEPL",
+    "projects_description": "Browse our water treatment projects, including completed and ongoing installations.",
+    "location_title": "MEEPL | Water Treatment Solutions and Location",
+    "theme_color": "#2f4f4f"
+  },
+  "pages": ["/", "/location", "/projects-list"],
+  "products_and_services": [
+    "WTP (water treatment plants)", "STP (sewage treatment plants)", "ETP",
+    "Clariflocculator (CLF)", "Flash mixer", "Sluice gates",
+    "Gas chlorination systems", "MCC panels", "PLC panels", "PLC/SCADA (WTP SCADA)",
+    "Over head tank construction",
+    "EPC projects", "E&M projects", "WTP/STP equipment manufacturing"
+  ],
+  "projects": {
+    "completed": {
+      "STP": ["3 MLD, LEH", "12 MLD SBR based, Datia", "Max Tower, Noida (MBR based)"],
+      "WTP": [
+        "7 MLD WTP at Lalitpur, UP SWSM",
+        "11 MLD WTP at Kadesra, UPSWSM",
+        "6 no. WTP mechanical SITC at Lalitpur",
+        "5 no. WTP (26, 18, 13 MLD) at Sonbhadra, turnkey E&M project with MEEPL-make CLF, chlorination system, panels etc.",
+        "5 MLD WTP at Chandawali, UPSWSM - electrical and automation"
+      ],
+      "Chlorination": ["30+ chlorination system SITC for WTP, STP at PWSSB, Rajasthan PHED and UPSWSM"]
+    },
+    "ongoing": [
+      "35 MLD WTP at Oil India Limited, Assam",
+      "103 MLD WTP at Ujjain, MPJLN - civil work",
+      "90 MLD WTP mechanical, UPSWSM",
+      "8 no. STP for hospitals, Rajasthan",
+      "10 no. OHT, UPSWSM",
+      "31 MLD WTP, MPJLN - civil and mechanical"
+    ],
+    "electrical": "MCC panels, PLC panels, PLC SCADA SITC projects."
+  },
+  "dropped_template_filler": {
+    "note": "GoDaddy template copy that does not describe MEEPL's business. Not carried into the new site.",
+    "items": [
+      "Water filtration systems / water softeners / reverse osmosis / UV purification / water testing / maintenance blurbs",
+      "'My Blog' and 'Hear from our satisfied clients!' empty sections",
+      "'Subscribe - Stay up to date on the latest marketing ideas!' form",
+      "'Let's get started... marketing and business goals' contact copy",
+      "Opening hours table showing 'Today: Closed'"
+    ]
+  }
+}
