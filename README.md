@@ -7,6 +7,7 @@ Water and wastewater treatment plants, gas chlorination, MCC/PLC/SCADA.
 
 - `site/` static site (HTML + CSS, no build step). Open `site/index.html` or run `python3 -m http.server -d site`.
 - `content/site-content.json` everything captured from the live GoDaddy site on 2026-11-28 (company details, SEO metadata, project lists, and the template filler that was left out).
+- Brand: `meepl-logo.webp` is the supplied artwork (white plate, indigo wordmark), so it cannot sit on the navy header as-is. `python3 tools/logo-reverse.py` rebuilds it as a two-ink lockup — white wordmark, original green mark — into `site/assets/meepl-logo-reverse.{webp,png}`.
 
 ## To confirm with the client
 

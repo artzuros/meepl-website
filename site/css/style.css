@@ -5,10 +5,9 @@ body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans
 a{color:var(--navy)}a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 .wrap{max-width:72rem;margin:0 auto;padding:0 1.5rem}
 header.site{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff22}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.5rem;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:1rem;color:#fff;text-decoration:none}
-.brand svg{width:2rem;height:2.4rem}
-.brand b{font:400 2rem/1 var(--disp);letter-spacing:.01em}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:5.25rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:1.15rem;color:#fff;text-decoration:none}
+.brand img{height:3.75rem;width:auto;display:block}
 .brand small{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;line-height:1.5;border-left:1px solid #ffffff44;padding-left:1rem;max-width:17rem;opacity:.9}
 nav a{color:#fff;text-decoration:none;font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-left:1.75rem;padding:.5rem 0;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current=page]{border-bottom-color:var(--green)}
