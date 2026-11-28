@@ -26,6 +26,7 @@ Any static host works (Cloudflare Pages, Netlify, GitHub Pages). DNS for meepl.i
 ## Credits
 
 - Hero photo: 360 capture of a MEEPL clariflocculator from the company profile on Google Maps (uploaded as "Shivani Dwivedi"). Usage rights to be confirmed with the client; the footer credits the uploader.
+- Project photos in `site/assets/projects/` come from the same Google Maps listing (four UGC photos plus one 360 capture). Confirm usage rights with the client before launch.
 
 
 # Nice Websites
