@@ -1,4 +1,4 @@
-:root{--navy:#0a2452;--navy2:#071a3d;--green:#07b383;--mint:#7ef0c8;--ink:#0a2452;--paper:#f2f7f6;--line:#c9d9d6;--muted:#46607a;
+:root{--navy:#0a2452;--navy2:#071a3d;--green:#4db648;--mint:#a7e6a1;--ink:#0a2452;--paper:#f2f7f6;--line:#c9d9d6;--muted:#46607a;
 --disp:"Anton","Arial Narrow",Impact,sans-serif;--sans:"Inter","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-padding-top:5rem}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans)}
@@ -26,7 +26,7 @@ background-image:image-set(url(../assets/hero-clarifier-800.webp) type("image/we
 h1{font:400 clamp(3.4rem,10vw,7.5rem)/.95 var(--disp);margin:1.2rem 0 1.5rem;letter-spacing:-.01em}
 .hero p{max-width:30rem;font-size:1.1rem}
 .btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:1.1rem 1.6rem}
-.btn:hover{background:#05966c}.btn.dark{background:var(--navy)}.btn.dark:hover{background:var(--navy2)}
+.btn:hover{background:#3d9c3a}.btn.dark{background:var(--navy)}.btn.dark:hover{background:var(--navy2)}
 .stats{background:var(--green);color:#fff}
 .stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
 .stat{padding:2rem 1.5rem;border-left:1px solid #ffffff55}.stat:first-child{border-left:0;padding-left:0}
