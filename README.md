@@ -7,6 +7,8 @@ Water and wastewater treatment plants, gas chlorination, MCC/PLC/SCADA.
 
 - `site/` static site (HTML + CSS, no build step). Open `site/index.html` or run `python3 -m http.server -d site`.
 - `content/site-content.json` everything captured from the live GoDaddy site on 2026-11-28 (company details, SEO metadata, project lists, and the template filler that was left out).
+- `site/products.html` lists the product range from `DOCS/meepl-catalouge-update-5-big_compressed.pdf`, grouped by equipment family, names only.
+- `site/about.html` carries the company profile, mission/vision, directors and the three offices from the same brochure, illustrated with three images extracted from it (`site/assets/about/`).
 - Brand: `meepl-logo.webp` is the supplied artwork (white plate, indigo wordmark), so it cannot sit on the navy header as-is. `python3 tools/logo-reverse.py` rebuilds it as a two-ink lockup — white wordmark, original green mark — into `site/assets/meepl-logo-reverse.{webp,png}`.
 - Colour: `--green` in `site/css/style.css` is `#4DB648`, sampled from the logo artwork; `--mint` is its tint for focus rings. Keep both in sync with the logo if the brand green changes.
 
@@ -18,6 +20,7 @@ Water and wastewater treatment plants, gas chlorination, MCC/PLC/SCADA.
 - Expansion of approval acronyms and "LEH" (if it is Leh, Ladakh, the home page "States" stat becomes 6). Stats are derived from the project list: 103 MLD is the single largest plant, not total capacity.
 - Filtration stage in the treatment diagram on the home page is shown as context, not as a MEEPL product.
 - Company registration details (GST, CIN) if they want them in the footer.
+- The About page now publishes the brochure's three addresses (registered Delhi, correspondence Noida, factory Ghaziabad) and both directors' mobile numbers. Confirm those are current and meant to be public. The contact page and the footer carry the same three offices and both numbers.
 
 ## Deploy
 
